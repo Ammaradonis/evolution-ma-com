@@ -1,0 +1,74 @@
+{
+  "page": {
+    "url": "https://evolution-ma.com/wp-json/wp/v2/location/879",
+    "title": "",
+    "meta_description": "",
+    "canonical": "",
+    "crawl_timestamp": "2026-05-09T03:05:54.805Z",
+    "redirect_chain": [],
+    "status_code": 200,
+    "content_type": "application/json"
+  },
+  "frameworks": {
+    "detected": [],
+    "versions": {}
+  },
+  "network": {
+    "requests": [
+      {
+        "url": "https://evolution-ma.com/wp-json/wp/v2/location/879",
+        "method": "GET",
+        "status": 200,
+        "type": "document",
+        "initiator": "navigation",
+        "timing": {
+          "startTime": 1778295954817,
+          "endTime": 1778295956304,
+          "duration": 1487
+        }
+      }
+    ],
+    "third_party_domains": [
+      "evolution-ma.com"
+    ],
+    "aggregates": {
+      "total_requests": 1,
+      "by_type": {
+        "document": 1
+      },
+      "failed": 0,
+      "avg_response_time": 1487
+    }
+  },
+  "dom_metrics": {
+    "total_nodes": 7,
+    "max_depth": 3,
+    "script_counts": {
+      "inline": 0,
+      "external": 0,
+      "async": 0,
+      "defer": 0,
+      "blocking": 0
+    },
+    "blocking_resources": []
+  },
+  "content": {
+    "visible_text": "{\"id\":879,\"date\":\"2022-07-15T17:28:03\",\"date_gmt\":\"2022-07-15T17:28:03\",\"guid\":{\"rendered\":\"https:\\/\\/jaimesma.com\\/?post_type=location&#038;p=879\"},\"modified\":\"2024-01-25T21:15:39\",\"modified_gmt\":\"2024-01-25T21:15:39\",\"slug\":\"lincoln-ca\",\"status\":\"publish\",\"type\":\"location\",\"link\":\"https:\\/\\/evolution-ma.com\\/location\\/lincoln-ca\\/\",\"title\":{\"rendered\":\"Lincoln, CA\"},\"content\":{\"rendered\":\"<div id=\\\"block_67f4d737cd4875af14b3caa95ba230ac\\\" class=\\\"module block_67f4d737cd4875af14b3caa95ba230ac contact-info-hours all dark-font  p-t-large p-b-large \\\" style=\\\"background:;\\\">\\n    <div class=\\\"container\\\">\\n        <div class=\\\"content-left\\\" data-aos=\\\"fade-right\\\">\\n                                                                    <div class=\\\"contact-block\\\">\\n                        <span>Address<\\/span>\\n                                                            <a href=\\\"https:\\/\\/g.page\\/r\\/Cd6Q4YvwIyYQEAI\\/\\\" target=\\\"_blank\\\">825 Twelve Bridges Drive, Suite 60, Lincoln, CA 95648<\\/a>\\n                                                                    <\\/div>\\n                                        <div class=\\\"contact-block\\\">\\n                        <span>Phone Number<\\/span>\\n                        <a href=\\\"tel:9162093283\\\">916-209-3283<\\/a>\\n                    <\\/div>\\n                    <div class=\\\"contact-block\\\">\\n                        <span>Email Address<\\/span>\\n                        <a href=\\\"mailto:lincoln@evolution-ma.com\\\">lincoln@evolution-ma.com<\\/a>\\n                    <\\/div>\\n                                            <div class=\\\"contact-block social-icons\\\">\\n                                                            <a href=\\\"https:\\/\\/www.facebook.com\\/jaimesmalincoln\\\" target=\\\"_blank\\\"><i class=\\\"fab fa-facebook\\\"><\\/i><\\/a>\\n                                                            <a href=\\\"https:\\/\\/www.instagram.com\\/jaimesmalincoln\\\" target=\\\"_blank\\\"><i class=\\\"fab fa-instagram\\\"><\\/i><\\/a>\\n                                                            <a href=\\\"https:\\/\\/g.page\\/r\\/Cd6Q4YvwIyYQEAI\\/\\\" target=\\\"_blank\\\"><i class=\\\"fab fa-google\\\"><\\/i><\\/a>\\n                                                    <\\/div>\\n                                                        <\\/div>\\n        <div class=\\\"content-right\\\" data-aos=\\\"fade-left\\\">\\n                                                <div class=\\\"business-hours\\\">\\n                        <div class=\\\"business-hour-row\\\">\\n                            <span>Monday<\\/span>\\n                                                            3:00PM -7:00PM                                                    <\\/div>\\n                        <div class=\\\"business-hour-row\\\">\\n                            <span>Tuesday<\\/span>\\n                                                            3:00PM -7:30PM                                                    <\\/div>\\n                        <div class=\\\"business-hour-row\\\">\\n                            <span>Wednesday<\\/span>\\n                                                            3:00PM -7:00PM                                                    <\\/div>\\n                        <div class=\\\"business-hour-row\\\">\\n                            <span>Thursday<\\/span>\\n                                                            3:00PM -7:30PM                                                    <\\/div>\\n                        <div class=\\\"business-hour-row\\\">\\n                            <span>Friday<\\/span>\\n                                                            &#8211;                                                    <\\/div>\\n                        <div class=\\\"business-hour-row\\\">\\n                            <span>Saturday<\\/span>\\n                                                            &#8211;                                                    <\\/div>\\n                        <div class=\\\"business-hour-row\\\">\\n                            <span>Sunday<\\/span>\\n                                                            &#8211;                                                    <\\/div>\\n                    <\\/div>\\n                                    <\\/div>\\n    <\\/div>\\n<\\/div>\\n\\n<div id=\\\"block_c051f1629ab958ce62d4481a7232a72b\\\" class=\\\"module block_c051f1629ab958ce62d4481a7232a72b content-centered all light-font normal-font  p-t-large p-b-large -font -font \\\" style=\\\"background:#30375a;\\\">\\n    <style>\\n        .block_c051f1629ab958ce62d4481a7232a72b .banner-bg-gradient {\\n            background: linear-gradient(180deg,  0%,  100%);\\n            position: absolute;\\n            top: 0px;\\n            right: 0px;\\n            bottom: 0px;\\n            left: 0px;\\n        }\\n    <\\/style>\\n    <div class=\\\"banner-bg-gradient\\\"><\\/div>\\n    <div class=\\\"container\\\">    \\n        <div class=\\\"content-centered-container font-center\\\" data-aos=\\\"fade-down\\\">\\n            <div class=\\\"content-sub-header\\\">We proudly serve the communities of:<\\/div>\\n            <h2>Lincoln, CA<\\/h2>\\n                                <\\/div>\\n    <\\/div>\\n<\\/div>\\n\\n<div id=\\\"block_bd237ffe66a7ea370c4f4597d195976d\\\" class=\\\"module block_bd237ffe66a7ea370c4f4597d195976d full-width-map \\\">\\n                    <div class=\\\"all-map\\\" style=\\\"width: 100%; height: 350px; position: relative; overflow: hidden;\\\">\\n            <img decoding=\\\"async\\\" src=\\\"https:\\/\\/api.mapbox.com\\/styles\\/v1\\/mapbox\\/streets-v12\\/static\\/pin-s%2Bff0000%28-121.2886092%2C38.7960291%29\\/-121.2886092,38.7960291,15\\/1200x350@2x?access_token=REDACTED_MAPBOX_TOKEN\\\" \\n              alt=\\\"Map showing location at 6671 Blue Oaks Boulevard, Suite 3A, Rocklin, CA 95765\\\" \\n              style=\\\"width: 100%; height: 100%; object-fit: cover;\\\">        <\\/div>\\n                    <\\/div>\",\"protected\":false},\"comment_status\":\"closed\",\"ping_status\":\"closed\",\"template\":\"\",\"meta\":{\"_acf_changed\":false},\"class_list\":[\"post-879\",\"location\",\"type-location\",\"status-publish\",\"hentry\"],\"acf\":{\"map\":{\"address\":\"825 Twelve Bridges Drive, Suite 60, Lincoln, CA 95648\",\"lat\":38.8501054,\"lng\":-121.2872162,\"zoom\":15,\"place_id\":\"ChIJle7CYesim4ARH7Svx6RMsww\",\"street_number\":825,\"street_name\":\"Twelve Bridges Drive\",\"street_name_short\":\"Twelve Bridges Dr\",\"city\":\"Lincoln\",\"state\":\"California\",\"state_short\":\"CA\",\"post_code\":95648,\"country\":\"United States\",\"country_short\":\"US\"},\"hours\":{\"monday_hours\":\"3:00PM -7:00PM\",\"tuesday_hours\":\"3:00PM -7:30PM\",\"wednesday_hours\":\"3:00PM -7:00PM\",\"thursday_hours\":\"3:00PM -7:30PM\",\"friday_hours\":\"-\",\"saturday_hours\":\"-\",\"sunday_hours\":\"-\"},\"phone\":\"916-209-3283\",\"email\":\"lincoln@evolution-ma.com\",\"social\":[{\"network\":\"facebook\",\"url\":\"https:\\/\\/www.facebook.com\\/jaimesmalincoln\"},{\"network\":\"instagram\",\"url\":\"https:\\/\\/www.instagram.com\\/jaimesmalincoln\"},{\"network\":\"google\",\"url\":\"https:\\/\\/g.page\\/r\\/Cd6Q4YvwIyYQEAI\\/\"}],\"cities_serviced\":[{\"city_name\":\"San Francisco\"},{\"city_name\":\"Rocklin\"},{\"city_name\":\"Roseville\"},{\"city_name\":\"Lincoln\"}],\"integration_type\":\"spark\",\"integration_school_id\":\"3887\",\"integration_api_key\":\"REDACTED\",\"integration_kicksite_formcode\":\"\",\"hide_banner\":false,\"marketing_codes\":\"\"},\"_links\":{\"self\":[{\"href\":\"https:\\/\\/evolution-ma.com\\/wp-json\\/wp\\/v2\\/location\\/879\",\"targetHints\":{\"allow\":[\"GET\"]}}],\"collection\":[{\"href\":\"https:\\/\\/evolution-ma.com\\/wp-json\\/wp\\/v2\\/location\"}],\"about\":[{\"href\":\"https:\\/\\/evolution-ma.com\\/wp-json\\/wp\\/v2\\/types\\/location\"}],\"replies\":[{\"embeddable\":true,\"href\":\"https:\\/\\/evolution-ma.com\\/wp-json\\/wp\\/v2\\/comments?post=879\"}],\"wp:attachment\":[{\"href\":\"https:\\/\\/evolution-ma.com\\/wp-json\\/wp\\/v2\\/media?parent=879\"}],\"curies\":[{\"name\":\"wp\",\"href\":\"https:\\/\\/api.w.org\\/{rel}\",\"templated\":true}]}}",
+    "headings": [],
+    "ctas": [],
+    "inferred_intent": {
+      "primary": "contact",
+      "secondary": []
+    },
+    "hierarchy_summary": "No headings found"
+  },
+  "images": [],
+  "third_party": {
+    "analytics": [],
+    "booking": [],
+    "payment": [],
+    "chat": [],
+    "social": [],
+    "other": []
+  }
+}

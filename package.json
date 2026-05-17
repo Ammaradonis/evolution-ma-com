@@ -1,0 +1,11 @@
+{
+  "name": "evolution-ma-com",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-site.mjs",
+    "verify": "node scripts/verify-site.mjs"
+  },
+  "devDependencies": {}
+}

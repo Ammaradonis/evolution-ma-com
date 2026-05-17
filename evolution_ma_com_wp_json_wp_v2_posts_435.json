@@ -1,0 +1,77 @@
+{
+  "page": {
+    "url": "https://evolution-ma.com/wp-json/wp/v2/posts/435",
+    "title": "",
+    "meta_description": "",
+    "canonical": "",
+    "crawl_timestamp": "2026-05-09T03:06:44.738Z",
+    "redirect_chain": [],
+    "status_code": 200,
+    "content_type": "application/json"
+  },
+  "frameworks": {
+    "detected": [],
+    "versions": {}
+  },
+  "network": {
+    "requests": [
+      {
+        "url": "https://evolution-ma.com/wp-json/wp/v2/posts/435",
+        "method": "GET",
+        "status": 200,
+        "type": "document",
+        "initiator": "navigation",
+        "timing": {
+          "startTime": 1778296004755,
+          "endTime": 1778296006163,
+          "duration": 1408
+        }
+      }
+    ],
+    "third_party_domains": [
+      "evolution-ma.com"
+    ],
+    "aggregates": {
+      "total_requests": 1,
+      "by_type": {
+        "document": 1
+      },
+      "failed": 0,
+      "avg_response_time": 1408
+    }
+  },
+  "dom_metrics": {
+    "total_nodes": 7,
+    "max_depth": 3,
+    "script_counts": {
+      "inline": 0,
+      "external": 0,
+      "async": 0,
+      "defer": 0,
+      "blocking": 0
+    },
+    "blocking_resources": []
+  },
+  "content": {
+    "visible_text": "{\"id\":435,\"date\":\"2020-09-19T00:17:16\",\"date_gmt\":\"2020-09-19T00:17:16\",\"guid\":{\"rendered\":\"https:\\/\\/jaimesma.com\\/?p=435\"},\"modified\":\"2020-09-19T00:19:49\",\"modified_gmt\":\"2020-09-19T00:19:49\",\"slug\":\"the-positive-effects-of-martial-arts-for-a-child-in-school\",\"status\":\"publish\",\"type\":\"post\",\"link\":\"https:\\/\\/evolution-ma.com\\/2020\\/09\\/19\\/the-positive-effects-of-martial-arts-for-a-child-in-school\\/\",\"title\":{\"rendered\":\"The Positive Effects of Martial Arts for a Child in School\"},\"content\":{\"rendered\":\"<p>Grade school can be quite the experience for any child. It is a place where a child not only learns academically but one where a child must learn to socialize and function in the world. Unfortunately, there are a lot of negative experiences that a child may have when going through school. Whatever those experiences may be, it would be a good idea to have a child participate in martial arts classes. Doing so will give them the tools they need to survive the school experience. The benefits associated with taking martial arts classes are essential for them to be able to have a positive experience in school.<\\/p>\\n<h5>Helps them earn better grades in school<\\/h5>\\n<p>Getting good grades is reflective of a child\\u2019s comprehension of the material. But, it is also indicative of their discipline and responsibility traits. Through martial arts, students are to learn the fundamentals of stretch and physical routines. They also learn to become disciplined with practice and keeping up with their cleanliness of uniforms. Children learn how to be punctual and can focus their daily thoughts on the tasks at hand. Thus, being able to exhibit these positive traits will translate to better grades as schooling requires the proficiency of these characteristics.<\\/p>\\n<h5>Gives them the confidence to stand up to bullies<\\/h5>\\n<p>Bullying is a very prominent and unfortunate experience that many children will either witness or become victims of in their lifetimes. Being a part of martial arts can give children the strength and confidence that they need to stand up to these negative individuals. Not only will they learn about self-defense strategies, they will be able to feel assertive and courageous. Possessing self-confidence is the number one way for a child to be able to stand up for him\\/herself in any threatening situation. Through martial arts, they will learn that not all conflicts have to be physical. They will possess the mature mindset to tackle any conflict with assurance and pride.<\\/p>\\n<h5>Gives them the ability to make friends<\\/h5>\\n<p>Having friends and keeping them can be the big difference between a positive and negative school experience for children. They will latch onto people who share common interests with them and feel devastated when those relationships disappear. However, for children who regularly practice martial arts, they have a different capacity to make and keep friends in their circle. Besides making friends in the martial arts classes themselves, children are able to easily socialize and collaborate with other students at school. They instill a lot of the same discipline and traits they learn from martial arts in their everyday lives. For instance, they may be first to initiate a conversation with quiet students because they feel confident in themselves to do so.<\\/p>\\n<p>Being a part of something special such as martial arts can be greatly impactful for children. Especially when it comes to school, children can gain invaluable skills and behaviors that will allow them to have more successful experiences in social settings. Although school is meant to teach them about a variety of things, having martial arts as a supplement can significantly affect the way they approach schooling and their overall experiences.<\\/p>\\n\",\"protected\":false},\"excerpt\":{\"rendered\":\"<p>Grade school can be quite the experience for any child. It is a place where a child not only learns academically but one where a child must learn to socialize and function in the world. Unfortunately, there are a lot of negative experiences that a child may have when going through school. Whatever those experiences [&hellip;]<\\/p>\\n\",\"protected\":false},\"author\":1,\"featured_media\":0,\"comment_status\":\"closed\",\"ping_status\":\"closed\",\"sticky\":false,\"template\":\"\",\"format\":\"standard\",\"meta\":{\"_acf_changed\":false,\"footnotes\":\"\"},\"categories\":[1],\"tags\":[],\"class_list\":[\"post-435\",\"post\",\"type-post\",\"status-publish\",\"format-standard\",\"hentry\",\"category-uncategorized\"],\"acf\":{\"blog_author\":null,\"marketing_codes\":\"\"},\"_links\":{\"self\":[{\"href\":\"https:\\/\\/evolution-ma.com\\/wp-json\\/wp\\/v2\\/posts\\/435\",\"targetHints\":{\"allow\":[\"GET\"]}}],\"collection\":[{\"href\":\"https:\\/\\/evolution-ma.com\\/wp-json\\/wp\\/v2\\/posts\"}],\"about\":[{\"href\":\"https:\\/\\/evolution-ma.com\\/wp-json\\/wp\\/v2\\/types\\/post\"}],\"author\":[{\"embeddable\":true,\"href\":\"https:\\/\\/evolution-ma.com\\/wp-json\\/wp\\/v2\\/users\\/1\"}],\"replies\":[{\"embeddable\":true,\"href\":\"https:\\/\\/evolution-ma.com\\/wp-json\\/wp\\/v2\\/comments?post=435\"}],\"version-history\":[{\"count\":0,\"href\":\"https:\\/\\/evolution-ma.com\\/wp-json\\/wp\\/v2\\/posts\\/435\\/revisions\"}],\"wp:attachment\":[{\"href\":\"https:\\/\\/evolution-ma.com\\/wp-json\\/wp\\/v2\\/media?parent=435\"}],\"wp:term\":[{\"taxonomy\":\"category\",\"embeddable\":true,\"href\":\"https:\\/\\/evolution-ma.com\\/wp-json\\/wp\\/v2\\/categories?post=435\"},{\"taxonomy\":\"post_tag\",\"embeddable\":true,\"href\":\"https:\\/\\/evolution-ma.com\\/wp-json\\/wp\\/v2\\/tags?post=435\"}],\"curies\":[{\"name\":\"wp\",\"href\":\"https:\\/\\/api.w.org\\/{rel}\",\"templated\":true}]}}",
+    "headings": [],
+    "ctas": [],
+    "inferred_intent": {
+      "primary": "programs",
+      "secondary": [
+        "kids",
+        "blog"
+      ]
+    },
+    "hierarchy_summary": "No headings found"
+  },
+  "images": [],
+  "third_party": {
+    "analytics": [],
+    "booking": [],
+    "payment": [],
+    "chat": [],
+    "social": [],
+    "other": []
+  }
+}

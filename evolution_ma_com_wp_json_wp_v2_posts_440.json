@@ -1,0 +1,77 @@
+{
+  "page": {
+    "url": "https://evolution-ma.com/wp-json/wp/v2/posts/440",
+    "title": "",
+    "meta_description": "",
+    "canonical": "",
+    "crawl_timestamp": "2026-05-09T03:06:12.618Z",
+    "redirect_chain": [],
+    "status_code": 200,
+    "content_type": "application/json"
+  },
+  "frameworks": {
+    "detected": [],
+    "versions": {}
+  },
+  "network": {
+    "requests": [
+      {
+        "url": "https://evolution-ma.com/wp-json/wp/v2/posts/440",
+        "method": "GET",
+        "status": 200,
+        "type": "document",
+        "initiator": "navigation",
+        "timing": {
+          "startTime": 1778295972642,
+          "endTime": 1778295973410,
+          "duration": 768
+        }
+      }
+    ],
+    "third_party_domains": [
+      "evolution-ma.com"
+    ],
+    "aggregates": {
+      "total_requests": 1,
+      "by_type": {
+        "document": 1
+      },
+      "failed": 0,
+      "avg_response_time": 768
+    }
+  },
+  "dom_metrics": {
+    "total_nodes": 7,
+    "max_depth": 3,
+    "script_counts": {
+      "inline": 0,
+      "external": 0,
+      "async": 0,
+      "defer": 0,
+      "blocking": 0
+    },
+    "blocking_resources": []
+  },
+  "content": {
+    "visible_text": "{\"id\":440,\"date\":\"2020-09-19T00:21:14\",\"date_gmt\":\"2020-09-19T00:21:14\",\"guid\":{\"rendered\":\"https:\\/\\/jaimesma.com\\/?p=440\"},\"modified\":\"2021-05-12T15:07:47\",\"modified_gmt\":\"2021-05-12T15:07:47\",\"slug\":\"why-senior-citizens-can-benefit-from-martial-arts\",\"status\":\"publish\",\"type\":\"post\",\"link\":\"https:\\/\\/evolution-ma.com\\/2020\\/09\\/19\\/why-senior-citizens-can-benefit-from-martial-arts\\/\",\"title\":{\"rendered\":\"Why Senior Citizens Can Benefit From Martial Arts\"},\"content\":{\"rendered\":\"<p>As people grow older, they begin to find ways to be more productive and make use of their time. For senior citizens, in particular, they find that there is even more time they need to utilize and want to do so effectively. Many will go out and find other jobs while others will pursue hobbies and activities that they never could before retirement. Martial arts is one activity that many seniors should take advantage of in their pursuit of finding a participatory activity. There are many benefits associated with taking martial arts classes.<\\/p>\\n<h5>Sustain Mental Health<\\/h5>\\n<p>Growing older can be a wonderful thing as people become more experienced and wise in their lifetimes. However, the brain does not function as quickly or healthy as it did during childhood. With that said, seniors tend to experience more issues such as memory loss or slower reactions. Martial arts can significantly help alleviate these symptoms. It does so through the discipline and constant practice of reflexive routines that help seniors keep their mental alertness. The brain is a muscle that needs to be exercised just as much as other muscles within the body. Martial arts for seniors is especially important in maintaining their own mental health and awareness.<\\/p>\\n<h5>Make Friends and Build Community<\\/h5>\\n<p>As seniors grow into their retirements, their friend circles tend to decrease over time. They are no longer going to work each day and seeing their co-workers on a regular basis. Enlisting in and taking martial arts classes gives them a chance to make new friends and build a community. People in martial arts classes share a common interest in the sport. They may all have joined for different reasons, but the outcome is the same. There are a multitude of exercises that involve partner and group activities. This builds teamwork and each person feels connected to the entire group. They all build a sense of camaraderie and hold each other accountable. Again, this is a great reason for seniors to join martial arts classes because they need to be able to socialize and feel welcomed in things that foster that type of behavior.<\\/p>\\n<h5>Physical Fitness<\\/h5>\\n<p>Exercise is vitally important to everyone, but specifically to senior citizens. Bodily functions and strength are just not the same when it comes to a senior\\u2019s body versus people in their 30s. In order to keep up a healthy body, a senior should be sure to build muscle and bone strength. Osteoporosis is one of the most common conditions that any senior will begin to experience. This comes from a weak skeletal structure. To protect their bones, they need to build up their muscle strength. Martial arts tremendously helps with building that muscle strength as well as a person\\u2019s overall endurance. <\\/p>\\n<p>Heart disease is another common ailment for people over the age of 40. Practicing martial arts will significantly reduce a senior\\u2019s risk for heart diseases because of the physical routines associated with its art.<\\/p>\\n<p>Martial arts for seniors should be something that many people consider to be an all- around activity. Not only does it provide a chance for them to be active, but it can give them multiple mental benefits as well. Giving seniors the chance to do something once considered unconventional is an amazing opportunity to give them back their sense of self and confidence.<\\/p>\\n\",\"protected\":false},\"excerpt\":{\"rendered\":\"<p>As people grow older, they begin to find ways to be more productive and make use of their time. For senior citizens, in particular, they find that there is even more time they need to utilize and want to do so effectively. Many will go out and find other jobs while others will pursue hobbies [&hellip;]<\\/p>\\n\",\"protected\":false},\"author\":1,\"featured_media\":0,\"comment_status\":\"closed\",\"ping_status\":\"closed\",\"sticky\":false,\"template\":\"\",\"format\":\"standard\",\"meta\":{\"_acf_changed\":false,\"footnotes\":\"\"},\"categories\":[1],\"tags\":[],\"class_list\":[\"post-440\",\"post\",\"type-post\",\"status-publish\",\"format-standard\",\"hentry\",\"category-uncategorized\"],\"acf\":{\"blog_author\":null,\"marketing_codes\":\"\"},\"_links\":{\"self\":[{\"href\":\"https:\\/\\/evolution-ma.com\\/wp-json\\/wp\\/v2\\/posts\\/440\",\"targetHints\":{\"allow\":[\"GET\"]}}],\"collection\":[{\"href\":\"https:\\/\\/evolution-ma.com\\/wp-json\\/wp\\/v2\\/posts\"}],\"about\":[{\"href\":\"https:\\/\\/evolution-ma.com\\/wp-json\\/wp\\/v2\\/types\\/post\"}],\"author\":[{\"embeddable\":true,\"href\":\"https:\\/\\/evolution-ma.com\\/wp-json\\/wp\\/v2\\/users\\/1\"}],\"replies\":[{\"embeddable\":true,\"href\":\"https:\\/\\/evolution-ma.com\\/wp-json\\/wp\\/v2\\/comments?post=440\"}],\"version-history\":[{\"count\":0,\"href\":\"https:\\/\\/evolution-ma.com\\/wp-json\\/wp\\/v2\\/posts\\/440\\/revisions\"}],\"wp:attachment\":[{\"href\":\"https:\\/\\/evolution-ma.com\\/wp-json\\/wp\\/v2\\/media?parent=440\"}],\"wp:term\":[{\"taxonomy\":\"category\",\"embeddable\":true,\"href\":\"https:\\/\\/evolution-ma.com\\/wp-json\\/wp\\/v2\\/categories?post=440\"},{\"taxonomy\":\"post_tag\",\"embeddable\":true,\"href\":\"https:\\/\\/evolution-ma.com\\/wp-json\\/wp\\/v2\\/tags?post=440\"}],\"curies\":[{\"name\":\"wp\",\"href\":\"https:\\/\\/api.w.org\\/{rel}\",\"templated\":true}]}}",
+    "headings": [],
+    "ctas": [],
+    "inferred_intent": {
+      "primary": "programs",
+      "secondary": [
+        "blog",
+        "faq"
+      ]
+    },
+    "hierarchy_summary": "No headings found"
+  },
+  "images": [],
+  "third_party": {
+    "analytics": [],
+    "booking": [],
+    "payment": [],
+    "chat": [],
+    "social": [],
+    "other": []
+  }
+}

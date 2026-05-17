@@ -1,0 +1,74 @@
+{
+  "page": {
+    "url": "https://evolution-ma.com/wp-json/wp/v2/location/878",
+    "title": "",
+    "meta_description": "",
+    "canonical": "",
+    "crawl_timestamp": "2026-05-09T03:05:38.282Z",
+    "redirect_chain": [],
+    "status_code": 200,
+    "content_type": "application/json"
+  },
+  "frameworks": {
+    "detected": [],
+    "versions": {}
+  },
+  "network": {
+    "requests": [
+      {
+        "url": "https://evolution-ma.com/wp-json/wp/v2/location/878",
+        "method": "GET",
+        "status": 200,
+        "type": "document",
+        "initiator": "navigation",
+        "timing": {
+          "startTime": 1778295938301,
+          "endTime": 1778295939178,
+          "duration": 877
+        }
+      }
+    ],
+    "third_party_domains": [
+      "evolution-ma.com"
+    ],
+    "aggregates": {
+      "total_requests": 1,
+      "by_type": {
+        "document": 1
+      },
+      "failed": 0,
+      "avg_response_time": 877
+    }
+  },
+  "dom_metrics": {
+    "total_nodes": 7,
+    "max_depth": 3,
+    "script_counts": {
+      "inline": 0,
+      "external": 0,
+      "async": 0,
+      "defer": 0,
+      "blocking": 0
+    },
+    "blocking_resources": []
+  },
+  "content": {
+    "visible_text": "{\"id\":878,\"date\":\"2022-07-15T17:02:25\",\"date_gmt\":\"2022-07-15T17:02:25\",\"guid\":{\"rendered\":\"https:\\/\\/jaimesma.com\\/?post_type=location&#038;p=878\"},\"modified\":\"2024-01-25T21:15:28\",\"modified_gmt\":\"2024-01-25T21:15:28\",\"slug\":\"san-francisco-ca\",\"status\":\"publish\",\"type\":\"location\",\"link\":\"https:\\/\\/evolution-ma.com\\/location\\/san-francisco-ca\\/\",\"title\":{\"rendered\":\"San Francisco, CA\"},\"content\":{\"rendered\":\"<div id=\\\"block_af5e6f294530f311904f89e910009a21\\\" class=\\\"module block_af5e6f294530f311904f89e910009a21 contact-info-hours all dark-font  p-t-large p-b-large \\\" style=\\\"background:;\\\">\\n    <div class=\\\"container\\\">\\n        <div class=\\\"content-left\\\" data-aos=\\\"fade-right\\\">\\n                                                                    <div class=\\\"contact-block\\\">\\n                        <span>Address<\\/span>\\n                                                            <a href=\\\"https:\\/\\/g.page\\/r\\/Cd6Q4YvwIyYQEAI\\/\\\" target=\\\"_blank\\\">1201 Church Street, San Francisco, CA 94114<\\/a>\\n                                                                    <\\/div>\\n                                        <div class=\\\"contact-block\\\">\\n                        <span>Phone Number<\\/span>\\n                        <a href=\\\"tel:4152855425\\\">415-285-5425<\\/a>\\n                    <\\/div>\\n                    <div class=\\\"contact-block\\\">\\n                        <span>Email Address<\\/span>\\n                        <a href=\\\"mailto:sf@evolution-ma.com\\\">sf@evolution-ma.com<\\/a>\\n                    <\\/div>\\n                                            <div class=\\\"contact-block social-icons\\\">\\n                                                            <a href=\\\"https:\\/\\/www.facebook.com\\/jaimesmalincoln\\\" target=\\\"_blank\\\"><i class=\\\"fab fa-facebook\\\"><\\/i><\\/a>\\n                                                            <a href=\\\"https:\\/\\/www.instagram.com\\/jaimesmalincoln\\\" target=\\\"_blank\\\"><i class=\\\"fab fa-instagram\\\"><\\/i><\\/a>\\n                                                            <a href=\\\"https:\\/\\/g.page\\/r\\/Cd6Q4YvwIyYQEAI\\/\\\" target=\\\"_blank\\\"><i class=\\\"fab fa-google\\\"><\\/i><\\/a>\\n                                                    <\\/div>\\n                                                        <\\/div>\\n        <div class=\\\"content-right\\\" data-aos=\\\"fade-left\\\">\\n                                                <div class=\\\"business-hours\\\">\\n                        <div class=\\\"business-hour-row\\\">\\n                            <span>Monday<\\/span>\\n                                                            3:30 PM &#8211; 8:30 PM                                                    <\\/div>\\n                        <div class=\\\"business-hour-row\\\">\\n                            <span>Tuesday<\\/span>\\n                                                            3:30 PM &#8211; 8:30 PM                                                    <\\/div>\\n                        <div class=\\\"business-hour-row\\\">\\n                            <span>Wednesday<\\/span>\\n                                                            3:30 PM &#8211; 8:30 PM                                                    <\\/div>\\n                        <div class=\\\"business-hour-row\\\">\\n                            <span>Thursday<\\/span>\\n                                                            3:30 PM &#8211; 8:30 PM                                                    <\\/div>\\n                        <div class=\\\"business-hour-row\\\">\\n                            <span>Friday<\\/span>\\n                                                            CLOSED                                                    <\\/div>\\n                        <div class=\\\"business-hour-row\\\">\\n                            <span>Saturday<\\/span>\\n                                                            CLOSED                                                    <\\/div>\\n                        <div class=\\\"business-hour-row\\\">\\n                            <span>Sunday<\\/span>\\n                                                            CLOSED                                                    <\\/div>\\n                    <\\/div>\\n                                    <\\/div>\\n    <\\/div>\\n<\\/div>\\n\\n<div id=\\\"block_b42dd1e66e248a7df6be9a80e8862e11\\\" class=\\\"module block_b42dd1e66e248a7df6be9a80e8862e11 content-centered all light-font normal-font  p-t-large p-b-large -font -font \\\" style=\\\"background:#30375a;\\\">\\n    <style>\\n        .block_b42dd1e66e248a7df6be9a80e8862e11 .banner-bg-gradient {\\n            background: linear-gradient(180deg,  0%,  100%);\\n            position: absolute;\\n            top: 0px;\\n            right: 0px;\\n            bottom: 0px;\\n            left: 0px;\\n        }\\n    <\\/style>\\n    <div class=\\\"banner-bg-gradient\\\"><\\/div>\\n    <div class=\\\"container\\\">    \\n        <div class=\\\"content-centered-container font-center\\\" data-aos=\\\"fade-down\\\">\\n            <div class=\\\"content-sub-header\\\">We proudly serve the communities of:<\\/div>\\n            <h2>San Francisco, CA<\\/h2>\\n                                <\\/div>\\n    <\\/div>\\n<\\/div>\\n\\n<div id=\\\"block_fd1fc732dfb5a7d58c73bc593755e649\\\" class=\\\"module block_fd1fc732dfb5a7d58c73bc593755e649 full-width-map \\\">\\n                    <div class=\\\"all-map\\\" style=\\\"width: 100%; height: 350px; position: relative; overflow: hidden;\\\">\\n            <img decoding=\\\"async\\\" src=\\\"https:\\/\\/api.mapbox.com\\/styles\\/v1\\/mapbox\\/streets-v12\\/static\\/pin-s%2Bff0000%28-121.2886092%2C38.7960291%29\\/-121.2886092,38.7960291,15\\/1200x350@2x?access_token=REDACTED_MAPBOX_TOKEN\\\" \\n              alt=\\\"Map showing location at 6671 Blue Oaks Boulevard, Suite 3A, Rocklin, CA 95765\\\" \\n              style=\\\"width: 100%; height: 100%; object-fit: cover;\\\">        <\\/div>\\n                    <\\/div>\",\"protected\":false},\"comment_status\":\"closed\",\"ping_status\":\"closed\",\"template\":\"\",\"meta\":{\"_acf_changed\":false},\"class_list\":[\"post-878\",\"location\",\"type-location\",\"status-publish\",\"hentry\"],\"acf\":{\"map\":{\"address\":\"1201 Church Street, San Francisco, CA 94114\",\"lat\":37.7515756,\"lng\":-122.4272394,\"zoom\":13,\"place_id\":\"ChIJ7bA63BR-j4AR6tkGsA4ic8Y\",\"street_number\":1201,\"street_name\":\"Church Street\",\"street_name_short\":\"Church St\",\"city\":\"San Francisco\",\"city_short\":\"SF\",\"state\":\"California\",\"state_short\":\"CA\",\"post_code\":94114,\"country\":\"United States\",\"country_short\":\"US\"},\"hours\":{\"monday_hours\":\"3:30 PM - 8:30 PM\",\"tuesday_hours\":\"3:30 PM - 8:30 PM\",\"wednesday_hours\":\"3:30 PM - 8:30 PM\",\"thursday_hours\":\"3:30 PM - 8:30 PM\",\"friday_hours\":\"CLOSED\",\"saturday_hours\":\"CLOSED\",\"sunday_hours\":\"CLOSED\"},\"phone\":\"415-285-5425\",\"email\":\"sf@evolution-ma.com\",\"social\":[{\"network\":\"facebook\",\"url\":\"https:\\/\\/www.facebook.com\\/jaimesmalincoln\"},{\"network\":\"instagram\",\"url\":\"https:\\/\\/www.instagram.com\\/jaimesmalincoln\"},{\"network\":\"google\",\"url\":\"https:\\/\\/g.page\\/r\\/Cd6Q4YvwIyYQEAI\\/\"}],\"cities_serviced\":[{\"city_name\":\"San Francisco\"},{\"city_name\":\"Rocklin\"},{\"city_name\":\"Roseville\"},{\"city_name\":\"Lincoln\"}],\"integration_type\":\"spark\",\"integration_school_id\":\"2884\",\"integration_api_key\":\"REDACTED\",\"integration_kicksite_formcode\":\"\",\"hide_banner\":false,\"marketing_codes\":\"\"},\"_links\":{\"self\":[{\"href\":\"https:\\/\\/evolution-ma.com\\/wp-json\\/wp\\/v2\\/location\\/878\",\"targetHints\":{\"allow\":[\"GET\"]}}],\"collection\":[{\"href\":\"https:\\/\\/evolution-ma.com\\/wp-json\\/wp\\/v2\\/location\"}],\"about\":[{\"href\":\"https:\\/\\/evolution-ma.com\\/wp-json\\/wp\\/v2\\/types\\/location\"}],\"replies\":[{\"embeddable\":true,\"href\":\"https:\\/\\/evolution-ma.com\\/wp-json\\/wp\\/v2\\/comments?post=878\"}],\"wp:attachment\":[{\"href\":\"https:\\/\\/evolution-ma.com\\/wp-json\\/wp\\/v2\\/media?parent=878\"}],\"curies\":[{\"name\":\"wp\",\"href\":\"https:\\/\\/api.w.org\\/{rel}\",\"templated\":true}]}}",
+    "headings": [],
+    "ctas": [],
+    "inferred_intent": {
+      "primary": "contact",
+      "secondary": []
+    },
+    "hierarchy_summary": "No headings found"
+  },
+  "images": [],
+  "third_party": {
+    "analytics": [],
+    "booking": [],
+    "payment": [],
+    "chat": [],
+    "social": [],
+    "other": []
+  }
+}

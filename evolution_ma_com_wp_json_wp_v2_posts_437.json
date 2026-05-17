@@ -1,0 +1,78 @@
+{
+  "page": {
+    "url": "https://evolution-ma.com/wp-json/wp/v2/posts/437",
+    "title": "",
+    "meta_description": "",
+    "canonical": "",
+    "crawl_timestamp": "2026-05-09T03:06:28.714Z",
+    "redirect_chain": [],
+    "status_code": 200,
+    "content_type": "application/json"
+  },
+  "frameworks": {
+    "detected": [],
+    "versions": {}
+  },
+  "network": {
+    "requests": [
+      {
+        "url": "https://evolution-ma.com/wp-json/wp/v2/posts/437",
+        "method": "GET",
+        "status": 200,
+        "type": "document",
+        "initiator": "navigation",
+        "timing": {
+          "startTime": 1778295988724,
+          "endTime": 1778295989590,
+          "duration": 866
+        }
+      }
+    ],
+    "third_party_domains": [
+      "evolution-ma.com"
+    ],
+    "aggregates": {
+      "total_requests": 1,
+      "by_type": {
+        "document": 1
+      },
+      "failed": 0,
+      "avg_response_time": 866
+    }
+  },
+  "dom_metrics": {
+    "total_nodes": 7,
+    "max_depth": 3,
+    "script_counts": {
+      "inline": 0,
+      "external": 0,
+      "async": 0,
+      "defer": 0,
+      "blocking": 0
+    },
+    "blocking_resources": []
+  },
+  "content": {
+    "visible_text": "{\"id\":437,\"date\":\"2020-09-19T00:19:18\",\"date_gmt\":\"2020-09-19T00:19:18\",\"guid\":{\"rendered\":\"https:\\/\\/jaimesma.com\\/?p=437\"},\"modified\":\"2020-09-19T00:19:18\",\"modified_gmt\":\"2020-09-19T00:19:18\",\"slug\":\"protect-your-heart-with-martial-arts\",\"status\":\"publish\",\"type\":\"post\",\"link\":\"https:\\/\\/evolution-ma.com\\/2020\\/09\\/19\\/protect-your-heart-with-martial-arts\\/\",\"title\":{\"rendered\":\"Protect Your Heart with Martial Arts\"},\"content\":{\"rendered\":\"<p>Every year, the American Heart Association celebrates Heart Month to raise awareness about heart disease and heart health.<\\/p>\\n<p>What you may not know is that martial arts are great for the heart. In fact, the cardiac benefits of martial arts give a whole new meaning to the idea of cardiovascular fitness.<\\/p>\\n<p>With that in mind, here are some ways that taking martial arts classes can protect and strengthen your heart.<\\/p>\\n<h5>Martial Arts Raise the Heart Rate<\\/h5>\\n<p>The first way that martial arts can help the heart is by raising your heart rate when you work out. The heart is a muscle and it needs to be worked. When you take a martial arts class, your heart rate is elevated.<\\/p>\\n<p>The benefit of raising the heart rate is that it oxygenates the blood, and helps promote calorie burning even after you\\u2019re done working out. People of all ages need to keep their hearts pumping, and martial arts is a great way to do it.<\\/p>\\n<h5>Martial Arts Lower Blood Pressure<\\/h5>\\n<p>Did you know that a high-intensity martial arts workout can help lower your blood pressure? It\\u2019s true. Hypertension, or high blood pressure, is a leading contributor to heart disease.<\\/p>\\n<p>When you work out, your heart becomes stronger \\u2013 and that means that it can pump blood more efficiently than it can without exercise. The less effort your heart has to expend on pumping blood, the lower your blood pressure is.<\\/p>\\n<h5>Martial Arts Lower Cholesterol<\\/h5>\\n<p>LDL cholesterol \\u2013 the so-called \\u201cbad\\u201d cholesterol\\u201d \\u2013 is a contributing factor in heart disease. Regular participation in martial arts helps you lose weight and that decreases the amount of LDL cholesterol in your blood.<\\/p>\\n<p>There\\u2019s evidence that working out also shrinks the proteins that carry cholesterol through the bloodstream, making them less dangerous to the heart.<\\/p>\\n<p>On a related note, regular vigorous exercise \\u2013 such as the kind you get in a martial arts workout \\u2013 helps to increase HDL or \\u201cgood\\u201d cholesterol.<\\/p>\\n<h5>Martial Arts Reduces Stress<\\/h5>\\n<p>One thing that separates martial arts from many other forms of exercise is that it requires mental stillness combined with physical exertion.<\\/p>\\n<p>Mental stillness contributes to mindfulness, a practice that can significantly decrease stress and anxiety in both children and adults.<\\/p>\\n<p>Considering that there is a direct link between stress and heart health (stress contributes to high blood pressure and related issues), the fact that participating in martial arts can reduce stress is a huge benefit for the heart.<\\/p>\\n<h5>Conclusion<\\/h5>\\n<p>In addition to the benefits already mentioned, martial arts training also helps to improve discipline, build muscle coordination, and increase self-confidence.<\\/p>\\n<p>This month, why not give your heart a boost by adding martial arts to your workout routine?<\\/p>\\n\",\"protected\":false},\"excerpt\":{\"rendered\":\"<p>Every year, the American Heart Association celebrates Heart Month to raise awareness about heart disease and heart health. What you may not know is that martial arts are great for the heart. In fact, the cardiac benefits of martial arts give a whole new meaning to the idea of cardiovascular fitness. With that in mind, [&hellip;]<\\/p>\\n\",\"protected\":false},\"author\":1,\"featured_media\":0,\"comment_status\":\"closed\",\"ping_status\":\"closed\",\"sticky\":false,\"template\":\"\",\"format\":\"standard\",\"meta\":{\"_acf_changed\":false,\"footnotes\":\"\"},\"categories\":[1],\"tags\":[],\"class_list\":[\"post-437\",\"post\",\"type-post\",\"status-publish\",\"format-standard\",\"hentry\",\"category-uncategorized\"],\"acf\":{\"blog_author\":null,\"marketing_codes\":\"\"},\"_links\":{\"self\":[{\"href\":\"https:\\/\\/evolution-ma.com\\/wp-json\\/wp\\/v2\\/posts\\/437\",\"targetHints\":{\"allow\":[\"GET\"]}}],\"collection\":[{\"href\":\"https:\\/\\/evolution-ma.com\\/wp-json\\/wp\\/v2\\/posts\"}],\"about\":[{\"href\":\"https:\\/\\/evolution-ma.com\\/wp-json\\/wp\\/v2\\/types\\/post\"}],\"author\":[{\"embeddable\":true,\"href\":\"https:\\/\\/evolution-ma.com\\/wp-json\\/wp\\/v2\\/users\\/1\"}],\"replies\":[{\"embeddable\":true,\"href\":\"https:\\/\\/evolution-ma.com\\/wp-json\\/wp\\/v2\\/comments?post=437\"}],\"version-history\":[{\"count\":0,\"href\":\"https:\\/\\/evolution-ma.com\\/wp-json\\/wp\\/v2\\/posts\\/437\\/revisions\"}],\"wp:attachment\":[{\"href\":\"https:\\/\\/evolution-ma.com\\/wp-json\\/wp\\/v2\\/media?parent=437\"}],\"wp:term\":[{\"taxonomy\":\"category\",\"embeddable\":true,\"href\":\"https:\\/\\/evolution-ma.com\\/wp-json\\/wp\\/v2\\/categories?post=437\"},{\"taxonomy\":\"post_tag\",\"embeddable\":true,\"href\":\"https:\\/\\/evolution-ma.com\\/wp-json\\/wp\\/v2\\/tags?post=437\"}],\"curies\":[{\"name\":\"wp\",\"href\":\"https:\\/\\/api.w.org\\/{rel}\",\"templated\":true}]}}",
+    "headings": [],
+    "ctas": [],
+    "inferred_intent": {
+      "primary": "programs",
+      "secondary": [
+        "blog",
+        "faq",
+        "about"
+      ]
+    },
+    "hierarchy_summary": "No headings found"
+  },
+  "images": [],
+  "third_party": {
+    "analytics": [],
+    "booking": [],
+    "payment": [],
+    "chat": [],
+    "social": [],
+    "other": []
+  }
+}

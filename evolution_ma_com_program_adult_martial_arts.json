@@ -1,0 +1,1191 @@
+{
+  "page": {
+    "url": "https://evolution-ma.com/program/adult-martial-arts/",
+    "original_url": "https://evolution-ma.com/program/adult-martial-arts",
+    "title": "Rocklin Adult Martial Arts | Evolution Martial Arts",
+    "meta_description": "Whether you want to defend yourself, lose weight, or just have fun, our Rocklin adult martial arts classes have something to offer.",
+    "canonical": "https://evolution-ma.com/program/adult-martial-arts/",
+    "crawl_timestamp": "2026-05-09T03:00:53.889Z",
+    "redirect_chain": [
+      "https://evolution-ma.com/program/adult-martial-arts",
+      "https://evolution-ma.com/program/adult-martial-arts/"
+    ],
+    "status_code": 200,
+    "content_type": "text/html"
+  },
+  "frameworks": {
+    "detected": [
+      "jQuery",
+      "WordPress"
+    ],
+    "versions": {
+      "jQuery": "3.7.1",
+      "WordPress": "6.9.4"
+    }
+  },
+  "network": {
+    "requests": [
+      {
+        "url": "https://evolution-ma.com/program/adult-martial-arts",
+        "method": "GET",
+        "status": 301,
+        "type": "document",
+        "initiator": "navigation",
+        "timing": {
+          "startTime": 1778295653910,
+          "endTime": 1778295655082,
+          "duration": 1172
+        }
+      },
+      {
+        "url": "https://evolution-ma.com/program/adult-martial-arts/",
+        "method": "GET",
+        "status": 200,
+        "type": "document",
+        "initiator": "navigation",
+        "timing": {
+          "startTime": 1778295655085,
+          "endTime": 1778295657179,
+          "duration": 2094
+        }
+      },
+      {
+        "url": "https://region1.google-analytics.com/g/collect?v=2&tid=G-HMPL32GJ57&gtm=45je6562h1v890471968za200zd890471968&_p=1778295630632&gcd=13l3l3l2l1l1&npa=1&dma_cps=a&dma=1&_eu=AAAAAAQ&are=1&cid=1465913719.1778295566&frm=0&pscdl=noapi&rcb=3&sr=1280x720&uaa=x86&uab=64&uafvl=Not%253AA-Brand%3B99.0.0.0%7CHeadlessChrome%3B145.0.7632.6%7CChromium%3B145.0.7632.6&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us&_s=2&tag_exp=0~115616986~115938465~115938469~118463261~118494634&sid=1778295565&sct=1&seg=1&dl=https%3A%2F%2Fevolution-ma.com%2Fprogram%2Fteens-martial-arts%2F&dt=Rocklin%20Teens%20Martial%20Arts%20%7C%20Evolution%20Martial%20Arts&en=user_engagement&_et=26371&tfd=29008",
+        "method": "POST",
+        "status": 0,
+        "type": "fetch",
+        "initiator": "failed: net::ERR_ABORTED",
+        "timing": null
+      },
+      {
+        "url": "https://evolution-ma.com/wp-content/plugins/market-muscles-llc-wp-mm-admin-core-646e1bd2528bea8047fc4b54cd785853b310175b//css/mm-form.css?ver=6.9.4",
+        "method": "GET",
+        "status": 200,
+        "type": "stylesheet",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295657746,
+          "endTime": 1778295657747,
+          "duration": 1
+        }
+      },
+      {
+        "url": "https://evolution-ma.com/wp-includes/css/dashicons.min.css?ver=6.9.4",
+        "method": "GET",
+        "status": 200,
+        "type": "stylesheet",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295657747,
+          "endTime": 1778295657748,
+          "duration": 1
+        }
+      },
+      {
+        "url": "https://evolution-ma.com/wp-includes/js/thickbox/thickbox.css?ver=6.9.4",
+        "method": "GET",
+        "status": 200,
+        "type": "stylesheet",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295657748,
+          "endTime": 1778295657763,
+          "duration": 15
+        }
+      },
+      {
+        "url": "https://fonts.googleapis.com/css2?family=Ubuntu%3Aital%2Cwght%400%2C500%3B0%2C700%3B1%2C500%3B1%2C700&display=swap&ver=6.9.4",
+        "method": "GET",
+        "status": 200,
+        "type": "stylesheet",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295657763,
+          "endTime": 1778295657767,
+          "duration": 4
+        }
+      },
+      {
+        "url": "https://fonts.googleapis.com/css?family=Open+Sans%3A300italic%2C400italic%2C600italic%2C300%2C400%2C600&subset=latin%2Clatin-ext&display=fallback&ver=6.9.4",
+        "method": "GET",
+        "status": 200,
+        "type": "stylesheet",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295657767,
+          "endTime": 1778295657768,
+          "duration": 1
+        }
+      },
+      {
+        "url": "https://evolution-ma.com/wp-content/plugins/pojo-accessibility/assets/css/style.min.css?ver=1.0.0",
+        "method": "GET",
+        "status": 200,
+        "type": "stylesheet",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295657768,
+          "endTime": 1778295657768,
+          "duration": 0
+        }
+      },
+      {
+        "url": "https://evolution-ma.com/wp-content/themes/market-muscles-llc-wp-mm-theme-aaa303cda0dcb3e6de34b6d654f5588aa8b841be/assets/build/style.min.css?ver=6.9.4",
+        "method": "GET",
+        "status": 200,
+        "type": "stylesheet",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295657768,
+          "endTime": 1778295657769,
+          "duration": 1
+        }
+      },
+      {
+        "url": "https://evolution-ma.com/wp-content/themes/market-muscles-llc-wp-mm-theme-aaa303cda0dcb3e6de34b6d654f5588aa8b841be/assets/build/mm-quiz.min.css?ver=6.9.4",
+        "method": "GET",
+        "status": 200,
+        "type": "stylesheet",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295657771,
+          "endTime": 1778295657772,
+          "duration": 1
+        }
+      },
+      {
+        "url": "https://www.google.com/recaptcha/enterprise.js?render=6LfX_CAqAAAAAOjWa8Xax3f5C_ki9X_O_gFhZLFh",
+        "method": "GET",
+        "status": 200,
+        "type": "script",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295657773,
+          "endTime": 1778295657780,
+          "duration": 7
+        }
+      },
+      {
+        "url": "https://evolution-ma.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "method": "GET",
+        "status": 200,
+        "type": "script",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295657781,
+          "endTime": 1778295657782,
+          "duration": 1
+        }
+      },
+      {
+        "url": "https://evolution-ma.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+        "method": "GET",
+        "status": 200,
+        "type": "script",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295657782,
+          "endTime": 1778295657782,
+          "duration": 0
+        }
+      },
+      {
+        "url": "https://evolution-ma.com/wp-content/plugins/market-muscles-llc-wp-mm-admin-student-portal-5f8bf72ee5b53aa92fab58d8afd77b9653e3a0db/assets/build/mm-members.js?v=030055&ver=6.9.4",
+        "method": "GET",
+        "status": 200,
+        "type": "script",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295657783,
+          "endTime": 1778295657997,
+          "duration": 214
+        }
+      },
+      {
+        "url": "https://evolution-ma.com/wp-includes/js/imagesloaded.min.js?ver=5.0.0",
+        "method": "GET",
+        "status": 200,
+        "type": "script",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295657784,
+          "endTime": 1778295657786,
+          "duration": 2
+        }
+      },
+      {
+        "url": "https://evolution-ma.com/wp-content/themes/market-muscles-llc-wp-mm-theme-aaa303cda0dcb3e6de34b6d654f5588aa8b841be/assets/js/plugins/masonry.min.js?ver=6.9.4",
+        "method": "GET",
+        "status": 200,
+        "type": "script",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295657787,
+          "endTime": 1778295657788,
+          "duration": 1
+        }
+      },
+      {
+        "url": "https://evolution-ma.com/wp-content/themes/market-muscles-llc-wp-mm-theme-aaa303cda0dcb3e6de34b6d654f5588aa8b841be/assets/js/plugins/jquery.fancybox.min.js?ver=6.9.4",
+        "method": "GET",
+        "status": 200,
+        "type": "script",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295657788,
+          "endTime": 1778295657789,
+          "duration": 1
+        }
+      },
+      {
+        "url": "https://evolution-ma.com/wp-content/themes/market-muscles-llc-wp-mm-theme-aaa303cda0dcb3e6de34b6d654f5588aa8b841be/assets/js/plugins/swiper.min.js?ver=6.9.4",
+        "method": "GET",
+        "status": 200,
+        "type": "script",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295657789,
+          "endTime": 1778295657789,
+          "duration": 0
+        }
+      },
+      {
+        "url": "https://evolution-ma.com/wp-content/themes/market-muscles-llc-wp-mm-theme-aaa303cda0dcb3e6de34b6d654f5588aa8b841be/assets/js/plugins/aos.js?ver=6.9.4",
+        "method": "GET",
+        "status": 200,
+        "type": "script",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295657790,
+          "endTime": 1778295657794,
+          "duration": 4
+        }
+      },
+      {
+        "url": "https://evolution-ma.com/wp-content/themes/market-muscles-llc-wp-mm-theme-aaa303cda0dcb3e6de34b6d654f5588aa8b841be/assets/js/plugins/js.cookie.min.js?ver=6.9.4",
+        "method": "GET",
+        "status": 200,
+        "type": "script",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295657795,
+          "endTime": 1778295657796,
+          "duration": 1
+        }
+      },
+      {
+        "url": "https://evolution-ma.com/wp-content/themes/market-muscles-llc-wp-mm-theme-aaa303cda0dcb3e6de34b6d654f5588aa8b841be/assets/js/plugins/jquery.fitvids.js?ver=6.9.4",
+        "method": "GET",
+        "status": 200,
+        "type": "script",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295657796,
+          "endTime": 1778295657796,
+          "duration": 0
+        }
+      },
+      {
+        "url": "https://evolution-ma.com/wp-content/themes/market-muscles-llc-wp-mm-theme-aaa303cda0dcb3e6de34b6d654f5588aa8b841be/assets/js/script/script.js?ver=1",
+        "method": "GET",
+        "status": 200,
+        "type": "script",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295657797,
+          "endTime": 1778295657798,
+          "duration": 1
+        }
+      },
+      {
+        "url": "https://evolution-ma.com/wp-content/plugins/market-muscles-llc-wp-mm-admin-qr-code-90a68b34132164f16151ccf7bc7d6035bcb408f8/modules/js/front.js?ver=6.9.4",
+        "method": "GET",
+        "status": 200,
+        "type": "script",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295657798,
+          "endTime": 1778295657798,
+          "duration": 0
+        }
+      },
+      {
+        "url": "https://www.googletagmanager.com/gtag/js?id=G-HMPL32GJ57",
+        "method": "GET",
+        "status": 200,
+        "type": "script",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295657799,
+          "endTime": 1778295657799,
+          "duration": 0
+        }
+      },
+      {
+        "url": "https://evolution-ma.com/wp-content/plugins/market-muscles-llc-wp-mm-admin-qr-code-90a68b34132164f16151ccf7bc7d6035bcb408f8/modules/inc/assets/css/tw-bs4.css?ver=6.9.4",
+        "method": "GET",
+        "status": 200,
+        "type": "stylesheet",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295657799,
+          "endTime": 1778295657801,
+          "duration": 2
+        }
+      },
+      {
+        "url": "https://evolution-ma.com/wp-content/plugins/market-muscles-llc-wp-mm-admin-qr-code-90a68b34132164f16151ccf7bc7d6035bcb408f8/modules/css/front.css?ver=6.9.4",
+        "method": "GET",
+        "status": 200,
+        "type": "stylesheet",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295657802,
+          "endTime": 1778295657805,
+          "duration": 3
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/evolution-ma.com/2025/08/31022004/Screen-Shot-2025-08-30-at-7.17.52-PM.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295657806,
+          "endTime": 1778295657807,
+          "duration": 1
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/evolution-ma.com/2022/07/31020750/Screen-Shot-2025-08-30-at-7.07.35-PM.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295657807,
+          "endTime": 1778295657814,
+          "duration": 7
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/792/2022/07/15180155/karesa-guerrero.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295657815,
+          "endTime": 1778295657816,
+          "duration": 1
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/792/2022/07/15175735/Lyndsey-Dammann.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295657819,
+          "endTime": 1778295657820,
+          "duration": 1
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/792/2022/07/15175556/Shweta-Saxena.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295657820,
+          "endTime": 1778295657823,
+          "duration": 3
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/evolution-ma.com/2022/07/31021653/Screen-Shot-2025-08-30-at-7.16.24-PM.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295657823,
+          "endTime": 1778295657825,
+          "duration": 2
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/evolution-ma.com/2022/07/31021101/Screen-Shot-2025-08-30-at-7.10.32-PM.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295657825,
+          "endTime": 1778295657826,
+          "duration": 1
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/evolution-ma.com/2022/07/31020312/Screen-Shot-2025-08-30-at-7.02.25-PM.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295657827,
+          "endTime": 1778295657827,
+          "duration": 0
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/792/2023/09/29173212/Instagram_ProfilePicture_Image-removebg-1.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295657829,
+          "endTime": 1778295657830,
+          "duration": 1
+        }
+      },
+      {
+        "url": "https://content.marketmuscles.com/images/mm-logo.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295657833,
+          "endTime": 1778295657835,
+          "duration": 2
+        }
+      },
+      {
+        "url": "https://evolution-ma.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+        "method": "GET",
+        "status": 200,
+        "type": "script",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295657836,
+          "endTime": 1778295657836,
+          "duration": 0
+        }
+      },
+      {
+        "url": "https://evolution-ma.com/wp-content/plugins/market-muscles-llc-wp-mm-admin-core-646e1bd2528bea8047fc4b54cd785853b310175b/js/mm-form.js?ver=202605090355",
+        "method": "GET",
+        "status": 200,
+        "type": "script",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295657836,
+          "endTime": 1778295658210,
+          "duration": 374
+        }
+      },
+      {
+        "url": "https://evolution-ma.com/wp-includes/js/thickbox/thickbox.js?ver=3.1-20121105",
+        "method": "GET",
+        "status": 200,
+        "type": "script",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295657837,
+          "endTime": 1778295657837,
+          "duration": 0
+        }
+      },
+      {
+        "url": "https://evolution-ma.com/wp-content/plugins/wp-statistics/assets/js/tracker.js?ver=14.11.4",
+        "method": "GET",
+        "status": 200,
+        "type": "script",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295657837,
+          "endTime": 1778295657838,
+          "duration": 1
+        }
+      },
+      {
+        "url": "https://evolution-ma.com/wp-content/plugins/pojo-accessibility/assets/js/app.min.js?ver=1.0.0",
+        "method": "GET",
+        "status": 200,
+        "type": "script",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295657848,
+          "endTime": 1778295657848,
+          "duration": 0
+        }
+      },
+      {
+        "url": "https://evolution-ma.com/wp-content/plugins/wpforms-user-journey/assets/js/wpforms-user-journey.min.js?ver=1.2.0",
+        "method": "GET",
+        "status": 200,
+        "type": "script",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295657850,
+          "endTime": 1778295657850,
+          "duration": 0
+        }
+      },
+      {
+        "url": "https://www.gstatic.com/recaptcha/releases/U5VsmTDhJM1iOJUyw4DEUTYv/recaptcha__en.js",
+        "method": "GET",
+        "status": 200,
+        "type": "script",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295657850,
+          "endTime": 1778295658518,
+          "duration": 668
+        }
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/ubuntu/v21/4iCv6KVjbNBYlgoCjC3Ttw.ttf",
+        "method": "GET",
+        "status": 200,
+        "type": "font",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295658061,
+          "endTime": 1778295658062,
+          "duration": 1
+        }
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/ubuntu/v21/4iCv6KVjbNBYlgoCxCvTtw.ttf",
+        "method": "GET",
+        "status": 200,
+        "type": "font",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295658081,
+          "endTime": 1778295658086,
+          "duration": 5
+        }
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0RkxhjWV4exQ.ttf",
+        "method": "GET",
+        "status": 200,
+        "type": "font",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295658161,
+          "endTime": 1778295658161,
+          "duration": 0
+        }
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0B4uaVc.ttf",
+        "method": "GET",
+        "status": 200,
+        "type": "font",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295658162,
+          "endTime": 1778295658162,
+          "duration": 0
+        }
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsgH1x4uaVc.ttf",
+        "method": "GET",
+        "status": 200,
+        "type": "font",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295658162,
+          "endTime": 1778295658162,
+          "duration": 0
+        }
+      },
+      {
+        "url": "https://evolution-ma.com/wp-content/themes/market-muscles-llc-wp-mm-theme-aaa303cda0dcb3e6de34b6d654f5588aa8b841be/assets/fonts/fontawesome/fa-brands-400.woff2",
+        "method": "GET",
+        "status": 200,
+        "type": "font",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295658163,
+          "endTime": 1778295658163,
+          "duration": 0
+        }
+      },
+      {
+        "url": "https://evolution-ma.com/wp-content/themes/market-muscles-llc-wp-mm-theme-aaa303cda0dcb3e6de34b6d654f5588aa8b841be/assets/fonts/fontawesome/fa-solid-900.woff2",
+        "method": "GET",
+        "status": 200,
+        "type": "font",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295658173,
+          "endTime": 1778295658173,
+          "duration": 0
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/792/2020/09/17052600/bg-banner-adult.jpg",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295658198,
+          "endTime": 1778295658484,
+          "duration": 286
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/792/2020/09/22155554/adultbanner.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295658198,
+          "endTime": 1778295658680,
+          "duration": 482
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/792/2020/09/17052558/adult-martial-arts-1.jpg",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295658198,
+          "endTime": 1778295658961,
+          "duration": 763
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/792/2020/09/17052559/bg-content-adult.jpg",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295658199,
+          "endTime": 1778295658600,
+          "duration": 401
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/792/2020/09/22161258/543638_ata2018-99_092319.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295658199,
+          "endTime": 1778295659669,
+          "duration": 1470
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/792/2020/09/22161308/IMG_2884-scaled.jpg",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295658200,
+          "endTime": 1778295659651,
+          "duration": 1451
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/792/2020/09/17052555/adult-martial-arts-4.jpg",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295658202,
+          "endTime": 1778295659651,
+          "duration": 1449
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/792/2020/09/22161305/556284_384541778254340_160971754_n-e1658506449127.jpg",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295658203,
+          "endTime": 1778295659912,
+          "duration": 1709
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/792/2020/09/17052559/bg-testimonials-adult.jpg",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295658203,
+          "endTime": 1778295659661,
+          "duration": 1458
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/792/2022/07/15160742/Jaimes-Martial-Arts-footer-scaled.jpg",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295658203,
+          "endTime": 1778295658204,
+          "duration": 1
+        }
+      },
+      {
+        "url": "https://evolution-ma.com/wp-json/wp-statistics/v2/hit",
+        "method": "POST",
+        "status": 200,
+        "type": "xhr",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295658222,
+          "endTime": 1778295660633,
+          "duration": 2411
+        }
+      },
+      {
+        "url": "https://crm.marketmuscles.com/api/form/settings",
+        "method": "GET",
+        "status": 0,
+        "type": "fetch",
+        "initiator": "failed: net::ERR_NAME_NOT_RESOLVED",
+        "timing": null
+      },
+      {
+        "url": "https://evolution-ma.com/wp-includes/js/thickbox/loadingAnimation.gif",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295658294,
+          "endTime": 1778295658294,
+          "duration": 0
+        }
+      },
+      {
+        "url": "https://www.google.com/recaptcha/enterprise/anchor?ar=1&k=6LfX_CAqAAAAAOjWa8Xax3f5C_ki9X_O_gFhZLFh&co=aHR0cHM6Ly9ldm9sdXRpb24tbWEuY29tOjQ0Mw..&hl=en&v=U5VsmTDhJM1iOJUyw4DEUTYv&size=invisible&anchor-ms=20000&execute-ms=30000&cb=g1bvovtw5m3g",
+        "method": "GET",
+        "status": 200,
+        "type": "document",
+        "initiator": "navigation",
+        "timing": {
+          "startTime": 1778295658595,
+          "endTime": 1778295658760,
+          "duration": 165
+        }
+      },
+      {
+        "url": "https://www.gstatic.com/recaptcha/releases/U5VsmTDhJM1iOJUyw4DEUTYv/styles__ltr.css",
+        "method": "GET",
+        "status": 200,
+        "type": "stylesheet",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295658772,
+          "endTime": 1778295658790,
+          "duration": 18
+        }
+      },
+      {
+        "url": "https://www.gstatic.com/recaptcha/releases/U5VsmTDhJM1iOJUyw4DEUTYv/recaptcha__en.js",
+        "method": "GET",
+        "status": 200,
+        "type": "script",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295658791,
+          "endTime": 1778295659320,
+          "duration": 529
+        }
+      },
+      {
+        "url": "https://www.google.com/recaptcha/enterprise/webworker.js?hl=en&v=U5VsmTDhJM1iOJUyw4DEUTYv",
+        "method": "GET",
+        "status": 200,
+        "type": "script",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295659703,
+          "endTime": 1778295659926,
+          "duration": 223
+        }
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/roboto/v48/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbVmUiA8.ttf",
+        "method": "GET",
+        "status": 200,
+        "type": "font",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295659756,
+          "endTime": 1778295659758,
+          "duration": 2
+        }
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/roboto/v48/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWub2bVmUiA8.ttf",
+        "method": "GET",
+        "status": 200,
+        "type": "font",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295659767,
+          "endTime": 1778295659767,
+          "duration": 0
+        }
+      },
+      {
+        "url": "https://www.gstatic.com/recaptcha/api2/logo_48.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295659796,
+          "endTime": 1778295659813,
+          "duration": 17
+        }
+      },
+      {
+        "url": "https://www.gstatic.com/recaptcha/releases/U5VsmTDhJM1iOJUyw4DEUTYv/recaptcha__en.js",
+        "method": "GET",
+        "status": 200,
+        "type": "other",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295659926,
+          "endTime": 1778295661570,
+          "duration": 1644
+        }
+      },
+      {
+        "url": "https://region1.google-analytics.com/g/collect?v=2&tid=G-HMPL32GJ57&gtm=45je6562h1v890471968za200zd890471968&_p=1778295658016&gcd=13l3l3l2l1l1&npa=1&dma_cps=a&dma=1&_eu=AAAAAAQ&are=1&cid=1465913719.1778295566&frm=0&pscdl=noapi&rcb=13&sr=1280x720&uaa=x86&uab=64&uafvl=Not%253AA-Brand%3B99.0.0.0%7CHeadlessChrome%3B145.0.7632.6%7CChromium%3B145.0.7632.6&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=0~115938466~115938468~118463262~118494633&sid=1778295565&sct=1&seg=1&dl=https%3A%2F%2Fevolution-ma.com%2Fprogram%2Fadult-martial-arts%2F&dt=Rocklin%20Adult%20Martial%20Arts%20%7C%20Evolution%20Martial%20Arts&en=page_view&_ee=1&tfd=9292",
+        "method": "POST",
+        "status": 204,
+        "type": "fetch",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778295663206,
+          "endTime": 1778295663304,
+          "duration": 98
+        }
+      }
+    ],
+    "third_party_domains": [
+      "evolution-ma.com",
+      "region1.google-analytics.com",
+      "fonts.googleapis.com",
+      "www.google.com",
+      "www.googletagmanager.com",
+      "marketmusclescdn.nyc3.digitaloceanspaces.com",
+      "content.marketmuscles.com",
+      "www.gstatic.com",
+      "fonts.gstatic.com",
+      "crm.marketmuscles.com"
+    ],
+    "aggregates": {
+      "total_requests": 73,
+      "by_type": {
+        "document": 3,
+        "fetch": 3,
+        "stylesheet": 11,
+        "script": 23,
+        "image": 22,
+        "font": 9,
+        "xhr": 1,
+        "other": 1
+      },
+      "failed": 2,
+      "avg_response_time": 262.63013698630135
+    }
+  },
+  "dom_metrics": {
+    "total_nodes": 944,
+    "max_depth": 16,
+    "script_counts": {
+      "inline": 18,
+      "external": 20,
+      "async": 2,
+      "defer": 0,
+      "blocking": 18
+    },
+    "blocking_resources": [
+      "https://www.google.com/recaptcha/enterprise.js?render=6LfX_CAqAAAAAOjWa8Xax3f5C_ki9X_O_gFhZLFh",
+      "https://evolution-ma.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+      "https://evolution-ma.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+      "https://evolution-ma.com/wp-content/plugins/market-muscles-llc-wp-mm-admin-student-portal-5f8bf72ee5b53aa92fab58d8afd77b9653e3a0db/assets/build/mm-members.js?v=030055&ver=6.9.4",
+      "https://evolution-ma.com/wp-includes/js/imagesloaded.min.js?ver=5.0.0",
+      "https://evolution-ma.com/wp-content/themes/market-muscles-llc-wp-mm-theme-aaa303cda0dcb3e6de34b6d654f5588aa8b841be/assets/js/plugins/masonry.min.js?ver=6.9.4",
+      "https://evolution-ma.com/wp-content/themes/market-muscles-llc-wp-mm-theme-aaa303cda0dcb3e6de34b6d654f5588aa8b841be/assets/js/plugins/jquery.fancybox.min.js?ver=6.9.4",
+      "https://evolution-ma.com/wp-content/themes/market-muscles-llc-wp-mm-theme-aaa303cda0dcb3e6de34b6d654f5588aa8b841be/assets/js/plugins/swiper.min.js?ver=6.9.4",
+      "https://evolution-ma.com/wp-content/themes/market-muscles-llc-wp-mm-theme-aaa303cda0dcb3e6de34b6d654f5588aa8b841be/assets/js/plugins/aos.js?ver=6.9.4",
+      "https://evolution-ma.com/wp-content/themes/market-muscles-llc-wp-mm-theme-aaa303cda0dcb3e6de34b6d654f5588aa8b841be/assets/js/plugins/js.cookie.min.js?ver=6.9.4",
+      "https://evolution-ma.com/wp-content/themes/market-muscles-llc-wp-mm-theme-aaa303cda0dcb3e6de34b6d654f5588aa8b841be/assets/js/plugins/jquery.fitvids.js?ver=6.9.4",
+      "https://evolution-ma.com/wp-content/themes/market-muscles-llc-wp-mm-theme-aaa303cda0dcb3e6de34b6d654f5588aa8b841be/assets/js/script/script.js?ver=1",
+      "https://evolution-ma.com/wp-content/plugins/market-muscles-llc-wp-mm-admin-qr-code-90a68b34132164f16151ccf7bc7d6035bcb408f8/modules/js/front.js?ver=6.9.4",
+      "https://evolution-ma.com/wp-content/plugins/market-muscles-llc-wp-mm-admin-core-646e1bd2528bea8047fc4b54cd785853b310175b/js/mm-form.js?ver=202605090355",
+      "https://evolution-ma.com/wp-includes/js/thickbox/thickbox.js?ver=3.1-20121105",
+      "https://evolution-ma.com/wp-content/plugins/wp-statistics/assets/js/tracker.js?ver=14.11.4",
+      "https://evolution-ma.com/wp-content/plugins/pojo-accessibility/assets/js/app.min.js?ver=1.0.0",
+      "https://evolution-ma.com/wp-content/plugins/wpforms-user-journey/assets/js/wpforms-user-journey.min.js?ver=1.2.0",
+      "https://evolution-ma.com/wp-content/plugins/market-muscles-llc-wp-mm-admin-core-646e1bd2528bea8047fc4b54cd785853b310175b//css/mm-form.css?ver=6.9.4",
+      "https://evolution-ma.com/wp-includes/css/dashicons.min.css?ver=6.9.4",
+      "https://evolution-ma.com/wp-includes/js/thickbox/thickbox.css?ver=6.9.4",
+      "https://fonts.googleapis.com/css2?family=Ubuntu%3Aital%2Cwght%400%2C500%3B0%2C700%3B1%2C500%3B1%2C700&display=swap&ver=6.9.4",
+      "https://fonts.googleapis.com/css?family=Open+Sans%3A300italic%2C400italic%2C600italic%2C300%2C400%2C600&subset=latin%2Clatin-ext&display=fallback&ver=6.9.4",
+      "https://evolution-ma.com/wp-content/plugins/pojo-accessibility/assets/css/style.min.css?ver=1.0.0",
+      "https://evolution-ma.com/wp-content/themes/market-muscles-llc-wp-mm-theme-aaa303cda0dcb3e6de34b6d654f5588aa8b841be/assets/build/style.min.css?ver=6.9.4",
+      "https://evolution-ma.com/wp-content/themes/market-muscles-llc-wp-mm-theme-aaa303cda0dcb3e6de34b6d654f5588aa8b841be/assets/build/mm-quiz.min.css?ver=6.9.4",
+      "https://evolution-ma.com/wp-content/plugins/market-muscles-llc-wp-mm-admin-qr-code-90a68b34132164f16151ccf7bc7d6035bcb408f8/modules/inc/assets/css/tw-bs4.css?ver=6.9.4",
+      "https://evolution-ma.com/wp-content/plugins/market-muscles-llc-wp-mm-admin-qr-code-90a68b34132164f16151ccf7bc7d6035bcb408f8/modules/css/front.css?ver=6.9.4"
+    ]
+  },
+  "content": {
+    "visible_text": "Skip to content Open toolbar Accessibility Tools Accessibility Tools Increase Text Increase Text Decrease Text Decrease Text Grayscale Grayscale High Contrast High Contrast Negative Contrast Negative Contrast Light Background Light Background Links Underline Links Underline Readable Font Readable Font Reset Reset Evolution Martial Arts Rocklin, San Francisco, and Lincoln Martial Arts & Fitness for All Ages! Select location Adults Who Study Martial Arts Reap Significant Benefits Deliver a Knockout Punch to Your Usual Workout Studying martial arts is something that anybody – at any age or fitness level – can do. Martial arts classes are fun, empowering, and provide a great workout for adults. Whether you want to defend yourself, lose weight, or just have fun, our adult martial arts classes have something to offer. Nicole D EvolutionMA is great! The teachers are knowledgeable and child friendly. The classes are well organized and well paced. The kids enjoy going Kristen L LOVE this place! My son is so proud every time he accomplishes something in class Nicole D EvolutionMA is great! The teachers are knowledgeable and child friendly. The classes are well organized and well paced. The kids enjoy going Kristen L LOVE this place! My son is so proud every time he accomplishes something in class Family owned and operated since 1989. Since opening our first location we've been committed to bringing confidence-building martial arts classes to the community! Lincoln, CA 825 Twelve Bridges Drive, Suite 60, Lincoln, CA 95648 916-209-3283 lincoln@evolution-ma.com San Francisco, CA 1201 Church Street, San Francisco, CA 94114 415-285-5425 sf@evolution-ma.com Rocklin, CA 6671 Blue Oaks Boulevard, Suite 3A, Rocklin, CA 95765 916-771-5500 rocklin@evolution-ma.com © Evolution Martial Arts | Privacy Policy | Terms and Conditions Martial Arts & Dance Studio Websites by",
+    "headings": [
+      {
+        "level": "h1",
+        "text": "Adults Who Study Martial Arts Reap Significant Benefits\n                    Deliver a Knockout Punch to Your Usual Workout"
+      },
+      {
+        "level": "h2",
+        "text": "IN ONE OF THESE AREAS?"
+      },
+      {
+        "level": "h2",
+        "text": "FINDING THE TIME AND ENERGY TO EXERCISE CAN BE DIFFICULT"
+      },
+      {
+        "level": "h2",
+        "text": "BETTER YOURSELF WITH EVERY CLASS!"
+      },
+      {
+        "level": "h2",
+        "text": "LEARN HOW TO STAND UP FOR YOURSELF"
+      },
+      {
+        "level": "h2",
+        "text": "FEEL GREAT ABOUT YOURSELF"
+      },
+      {
+        "level": "h2",
+        "text": "CHALLENGING, CALORIE-BURNING WORKOUTS"
+      },
+      {
+        "level": "h2",
+        "text": "REGULAR EXERCISE HELPS ALLEVIATE ANXIETY"
+      },
+      {
+        "level": "h2",
+        "text": "FAQS"
+      },
+      {
+        "level": "h2",
+        "text": "MORE BENEFITS"
+      }
+    ],
+    "ctas": [
+      {
+        "text": "Open toolbar\n\t\t\t\t\t\n\t\t\t\t\t\tAccessibility Tools",
+        "type": "button",
+        "href": null
+      },
+      {
+        "text": "Increase TextIncrease Text",
+        "type": "button",
+        "href": null
+      },
+      {
+        "text": "Decrease TextDecrease Text",
+        "type": "button",
+        "href": null
+      },
+      {
+        "text": "GrayscaleGrayscale",
+        "type": "button",
+        "href": null
+      },
+      {
+        "text": "High ContrastHigh Contrast",
+        "type": "button",
+        "href": null
+      },
+      {
+        "text": "Negative ContrastNegative Contrast",
+        "type": "button",
+        "href": null
+      },
+      {
+        "text": "Light BackgroundLight Background",
+        "type": "button",
+        "href": null
+      },
+      {
+        "text": "Links UnderlineLinks Underline",
+        "type": "button",
+        "href": null
+      },
+      {
+        "text": "Readable FontReadable Font",
+        "type": "button",
+        "href": null
+      },
+      {
+        "text": "Reset\n\t\t\t\t\t\t\t\tReset",
+        "type": "button",
+        "href": null
+      },
+      {
+        "text": "Request Information",
+        "type": "button",
+        "href": null
+      },
+      {
+        "text": "Get Started Today!",
+        "type": "button",
+        "href": null
+      },
+      {
+        "text": "Get Started Now",
+        "type": "button",
+        "href": null
+      }
+    ],
+    "inferred_intent": {
+      "primary": "programs",
+      "secondary": [
+        "faq",
+        "contact",
+        "kids"
+      ]
+    },
+    "hierarchy_summary": "h1: Adults Who Study Martial Arts Reap Significant Benefits\n                    Deliver a Knockout Punch to Your Usual Workout\n  h2: IN ONE OF THESE AREAS?\n  h2: FINDING THE TIME AND ENERGY TO EXERCISE CAN BE DIFFICULT\n  h2: BETTER YOURSELF WITH EVERY CLASS!\n  h2: LEARN HOW TO STAND UP FOR YOURSELF\n  h2: FEEL GREAT ABOUT YOURSELF\n  h2: CHALLENGING, CALORIE-BURNING WORKOUTS\n  h2: REGULAR EXERCISE HELPS ALLEVIATE ANXIETY\n  h2: FAQS\n  h2: MORE BENEFITS"
+  },
+  "images": [
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/evolution-ma.com/2025/08/31022004/Screen-Shot-2025-08-30-at-7.17.52-PM.png",
+      "page_url": "https://evolution-ma.com/program/adult-martial-arts/",
+      "alt": "",
+      "surrounding_text": "Asanee via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/evolution-ma.com/2022/07/31020750/Screen-Shot-2025-08-30-at-7.07.35-PM.png",
+      "page_url": "https://evolution-ma.com/program/adult-martial-arts/",
+      "alt": "",
+      "surrounding_text": "Nicole D via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/792/2022/07/15180155/karesa-guerrero.png",
+      "page_url": "https://evolution-ma.com/program/adult-martial-arts/",
+      "alt": "",
+      "surrounding_text": "Karesa Guerrero via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/792/2022/07/15175735/Lyndsey-Dammann.png",
+      "page_url": "https://evolution-ma.com/program/adult-martial-arts/",
+      "alt": "",
+      "surrounding_text": "Lyndsey Dammann via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/792/2022/07/15175556/Shweta-Saxena.png",
+      "page_url": "https://evolution-ma.com/program/adult-martial-arts/",
+      "alt": "",
+      "surrounding_text": "Shweta Saxena via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/evolution-ma.com/2022/07/31021653/Screen-Shot-2025-08-30-at-7.16.24-PM.png",
+      "page_url": "https://evolution-ma.com/program/adult-martial-arts/",
+      "alt": "",
+      "surrounding_text": "Kristen L via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/evolution-ma.com/2022/07/31021101/Screen-Shot-2025-08-30-at-7.10.32-PM.png",
+      "page_url": "https://evolution-ma.com/program/adult-martial-arts/",
+      "alt": "",
+      "surrounding_text": "Viola D via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/evolution-ma.com/2022/07/31020312/Screen-Shot-2025-08-30-at-7.02.25-PM.png",
+      "page_url": "https://evolution-ma.com/program/adult-martial-arts/",
+      "alt": "",
+      "surrounding_text": "Jamie D via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/792/2023/09/29173212/Instagram_ProfilePicture_Image-removebg-1.png",
+      "page_url": "https://evolution-ma.com/program/adult-martial-arts/",
+      "alt": "Evolution Martial Arts",
+      "surrounding_text": "Evolution Martial Arts",
+      "inferred_purpose": "hero"
+    },
+    {
+      "src": "https://content.marketmuscles.com/images/mm-logo.png",
+      "page_url": "https://evolution-ma.com/program/adult-martial-arts/",
+      "alt": "Market Muscles",
+      "surrounding_text": "Market Muscles",
+      "inferred_purpose": "general"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/792/2020/09/17052600/bg-banner-adult.jpg",
+      "page_url": "https://evolution-ma.com/program/adult-martial-arts/",
+      "alt": "",
+      "surrounding_text": "",
+      "inferred_purpose": "hero"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/792/2020/09/17052559/bg-content-adult.jpg",
+      "page_url": "https://evolution-ma.com/program/adult-martial-arts/",
+      "alt": "",
+      "surrounding_text": ".block_cfa858eff8ee8ee5e5d5acc0d4eeb6be .banner-bg-gradient {\n            background: linear-gradient(180deg,  0%,  100%);\n            position: absolute;\n            top: 0px;\n            right: 0px;\n            bottom: 0px;\n            left: 0px;\n        }\n    \n    \n        \n        \n            \n            BETTER YOURSELF WITH EVERY CLASS!\n            Our martial arts classes for adults can help you build core strength, increase your flexibility, learn how to defend yourself and the people y",
+      "inferred_purpose": "general"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/792/2020/09/17052559/bg-testimonials-adult.jpg",
+      "page_url": "https://evolution-ma.com/program/adult-martial-arts/",
+      "alt": "",
+      "surrounding_text": "Nicole D\n                                    EvolutionMA is great! The teachers are knowledgeable and child friendly. The classes are well organized and well paced. The kids enjoy going\n                                \n                            \n                                                                                        \n                                    \n                                    \n                                    Kristen L\n                                    LOVE th",
+      "inferred_purpose": "general"
+    }
+  ],
+  "third_party": {
+    "analytics": [
+      "Google Analytics",
+      "Google Tag Manager"
+    ],
+    "booking": [],
+    "payment": [],
+    "chat": [],
+    "social": [],
+    "other": []
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "page": {
+    "url": "https://evolution-ma.com/category/uncategorized/feed/",
+    "original_url": "https://evolution-ma.com/category/uncategorized/feed",
+    "title": "",
+    "meta_description": "",
+    "canonical": "",
+    "crawl_timestamp": "2026-05-09T03:06:50.628Z",
+    "redirect_chain": [
+      "https://evolution-ma.com/category/uncategorized/feed",
+      "https://evolution-ma.com/category/uncategorized/feed/"
+    ],
+    "status_code": 200,
+    "content_type": "text/plain"
+  },
+  "frameworks": {
+    "detected": [],
+    "versions": {}
+  },
+  "network": {
+    "requests": [
+      {
+        "url": "https://evolution-ma.com/category/uncategorized/feed",
+        "method": "GET",
+        "status": 301,
+        "type": "document",
+        "initiator": "navigation",
+        "timing": {
+          "startTime": 1778296010642,
+          "endTime": 1778296011669,
+          "duration": 1027
+        }
+      },
+      {
+        "url": "https://evolution-ma.com/category/uncategorized/feed/",
+        "method": "GET",
+        "status": 200,
+        "type": "document",
+        "initiator": "navigation",
+        "timing": {
+          "startTime": 1778296011671,
+          "endTime": 1778296012466,
+          "duration": 795
+        }
+      }
+    ],
+    "third_party_domains": [
+      "evolution-ma.com"
+    ],
+    "aggregates": {
+      "total_requests": 2,
+      "by_type": {
+        "document": 2
+      },
+      "failed": 0,
+      "avg_response_time": 911
+    }
+  },
+  "dom_metrics": {
+    "total_nodes": 5,
+    "max_depth": 3,
+    "script_counts": {
+      "inline": 0,
+      "external": 0,
+      "async": 0,
+      "defer": 0,
+      "blocking": 0
+    },
+    "blocking_resources": []
+  },
+  "content": {
+    "visible_text": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><rss version=\"2.0\"\n\txmlns:content=\"http://purl.org/rss/1.0/modules/content/\"\n\txmlns:wfw=\"http://wellformedweb.org/CommentAPI/\"\n\txmlns:dc=\"http://purl.org/dc/elements/1.1/\"\n\txmlns:atom=\"http://www.w3.org/2005/Atom\"\n\txmlns:sy=\"http://purl.org/rss/1.0/modules/syndication/\"\n\txmlns:slash=\"http://purl.org/rss/1.0/modules/slash/\"\n\t>\n\n<channel>\n\t<title>Uncategorized &#8211; Evolution Martial Arts</title>\n\t<atom:link href=\"https://evolution-ma.com/category/uncategorized/feed/\" rel=\"self\" type=\"application/rss+xml\" />\n\t<link>https://evolution-ma.com</link>\n\t<description>Just another musclegrid.io Sites site</description>\n\t<lastBuildDate>Wed, 12 May 2021 15:07:47 +0000</lastBuildDate>\n\t<language>en-US</language>\n\t<sy:updatePeriod>\n\thourly\t</sy:updatePeriod>\n\t<sy:updateFrequency>\n\t1\t</sy:updateFrequency>\n\t<generator>https://wordpress.org/?v=6.9.4</generator>\n\t<item>\n\t\t<title>Why Senior Citizens Can Benefit From Martial Arts</title>\n\t\t<link>https://evolution-ma.com/2020/09/19/why-senior-citizens-can-benefit-from-martial-arts/</link>\n\t\t\n\t\t<dc:creator><![CDATA[stephenreinstein]]></dc:creator>\n\t\t<pubDate>Sat, 19 Sep 2020 00:21:14 +0000</pubDate>\n\t\t\t\t<category><![CDATA[Uncategorized]]></category>\n\t\t<guid isPermaLink=\"false\">https://jaimesma.com/?p=440</guid>\n\n\t\t\t\t\t<description><![CDATA[As people grow older, they begin to find ways to be more productive and make use of their time. For senior citizens, in particular, they find that there is even more time they need to utilize and want to do so effectively. Many will go out and find other jobs while others will pursue hobbies [&#8230;]]]></description>\n\t\t\t\t\t\t\t\t\t\t<content:encoded><![CDATA[<p>As people grow older, they begin to find ways to be more productive and make use of their time. For senior citizens, in particular, they find that there is even more time they need to utilize and want to do so effectively. Many will go out and find other jobs while others will pursue hobbies and activities that they never could before retirement. Martial arts is one activity that many seniors should take advantage of in their pursuit of finding a participatory activity. There are many benefits associated with taking martial arts classes.</p>\n<h5>Sustain Mental Health</h5>\n<p>Growing older can be a wonderful thing as people become more experienced and wise in their lifetimes. However, the brain does not function as quickly or healthy as it did during childhood. With that said, seniors tend to experience more issues such as memory loss or slower reactions. Martial arts can significantly help alleviate these symptoms. It does so through the discipline and constant practice of reflexive routines that help seniors keep their mental alertness. The brain is a muscle that needs to be exercised just as much as other muscles within the body. Martial arts for seniors is especially important in maintaining their own mental health and awareness.</p>\n<h5>Make Friends and Build Community</h5>\n<p>As seniors grow into their retirements, their friend circles tend to decrease over time. They are no longer going to work each day and seeing their co-workers on a regular basis. Enlisting in and taking martial arts classes gives them a chance to make new friends and build a community. People in martial arts classes share a common interest in the sport. They may all have joined for different reasons, but the outcome is the same. There are a multitude of exercises that involve partner and group activities. This builds teamwork and each person feels connected to the entire group. They all build a sense of camaraderie and hold each other accountable. Again, this is a great reason for seniors to join martial arts classes because they need to be able to socialize and feel welcomed in things that foster that type of behavior.</p>\n<h5>Physical Fitness</h5>\n<p>Exercise is vitally important to everyone, but specifically to senior citizens. Bodily functions and strength are just not the same when it comes to a senior’s body versus people in their 30s. In order to keep up a healthy body, a senior should be sure to build muscle and bone strength. Osteoporosis is one of the most common conditions that any senior will begin to experience. This comes from a weak skeletal structure. To protect their bones, they need to build up their muscle strength. Martial arts tremendously helps with building that muscle strength as well as a person’s overall endurance. </p>\n<p>Heart disease is another common ailment for people over the age of 40. Practicing martial arts will significantly reduce a senior’s risk for heart diseases because of the physical routines associated with its art.</p>\n<p>Martial arts for seniors should be something that many people consider to be an all- around activity. Not only does it provide a chance for them to be active, but it can give them multiple mental benefits as well. Giving seniors the chance to do something once considered unconventional is an amazing opportunity to give them back their sense of self and confidence.</p>\n]]></content:encoded>\n\t\t\t\t\t\n\t\t\n\t\t\n\t\t\t</item>\n\t\t<item>\n\t\t<title>Protect Your Heart with Martial Arts</title>\n\t\t<link>https://evolution-ma.com/2020/09/19/protect-your-heart-with-martial-arts/</link>\n\t\t\n\t\t<dc:creator><![CDATA[stephenreinstein]]></dc:creator>\n\t\t<pubDate>Sat, 19 Sep 2020 00:19:18 +0000</pubDate>\n\t\t\t\t<category><![CDATA[Uncategorized]]></category>\n\t\t<guid isPermaLink=\"false\">https://jaimesma.com/?p=437</guid>\n\n\t\t\t\t\t<description><![CDATA[Every year, the American Heart Association celebrates Heart Month to raise awareness about heart disease and heart health. What you may not know is that martial arts are great for the heart. In fact, the cardiac benefits of martial arts give a whole new meaning to the idea of cardiovascular fitness. With that in mind, [&#8230;]]]></description>\n\t\t\t\t\t\t\t\t\t\t<content:encoded><![CDATA[<p>Every year, the American Heart Association celebrates Heart Month to raise awareness about heart disease and heart health.</p>\n<p>What you may not know is that martial arts are great for the heart. In fact, the cardiac benefits of martial arts give a whole new meaning to the idea of cardiovascular fitness.</p>\n<p>With that in mind, here are some ways that taking martial arts classes can protect and strengthen your heart.</p>\n<h5>Martial Arts Raise the Heart Rate</h5>\n<p>The first way that martial arts can help the heart is by raising your heart rate when you work out. The heart is a muscle and it needs to be worked. When you take a martial arts class, your heart rate is elevated.</p>\n<p>The benefit of raising the heart rate is that it oxygenates the blood, and helps promote calorie burning even after you’re done working out. People of all ages need to keep their hearts pumping, and martial arts is a great way to do it.</p>\n<h5>Martial Arts Lower Blood Pressure</h5>\n<p>Did you know that a high-intensity martial arts workout can help lower your blood pressure? It’s true. Hypertension, or high blood pressure, is a leading contributor to heart disease.</p>\n<p>When you work out, your heart becomes stronger – and that means that it can pump blood more efficiently than it can without exercise. The less effort your heart has to expend on pumping blood, the lower your blood pressure is.</p>\n<h5>Martial Arts Lower Cholesterol</h5>\n<p>LDL cholesterol – the so-called “bad” cholesterol” – is a contributing factor in heart disease. Regular participation in martial arts helps you lose weight and that decreases the amount of LDL cholesterol in your blood.</p>\n<p>There’s evidence that working out also shrinks the proteins that carry cholesterol through the bloodstream, making them less dangerous to the heart.</p>\n<p>On a related note, regular vigorous exercise – such as the kind you get in a martial arts workout – helps to increase HDL or “good” cholesterol.</p>\n<h5>Martial Arts Reduces Stress</h5>\n<p>One thing that separates martial arts from many other forms of exercise is that it requires mental stillness combined with physical exertion.</p>\n<p>Mental stillness contributes to mindfulness, a practice that can significantly decrease stress and anxiety in both children and adults.</p>\n<p>Considering that there is a direct link between stress and heart health (stress contributes to high blood pressure and related issues), the fact that participating in martial arts can reduce stress is a huge benefit for the heart.</p>\n<h5>Conclusion</h5>\n<p>In addition to the benefits already mentioned, martial arts training also helps to improve discipline, build muscle coordination, and increase self-confidence.</p>\n<p>This month, why not give your heart a boost by adding martial arts to your workout routine?</p>\n]]></content:encoded>\n\t\t\t\t\t\n\t\t\n\t\t\n\t\t\t</item>\n\t\t<item>\n\t\t<title>The Positive Effects of Martial Arts for a Child in School</title>\n\t\t<link>https://evolution-ma.com/2020/09/19/the-positive-effects-of-martial-arts-for-a-child-in-school/</link>\n\t\t\n\t\t<dc:creator><![CDATA[stephenreinstein]]></dc:creator>\n\t\t<pubDate>Sat, 19 Sep 2020 00:17:16 +0000</pubDate>\n\t\t\t\t<category><![CDATA[Uncategorized]]></category>\n\t\t<guid isPermaLink=\"false\">https://jaimesma.com/?p=435</guid>\n\n\t\t\t\t\t<description><![CDATA[Grade school can be quite the experience for any child. It is a place where a child not only learns academically but one where a child must learn to socialize and function in the world. Unfortunately, there are a lot of negative experiences that a child may have when going through school. Whatever those experiences [&#8230;]]]></description>\n\t\t\t\t\t\t\t\t\t\t<content:encoded><![CDATA[<p>Grade school can be quite the experience for any child. It is a place where a child not only learns academically but one where a child must learn to socialize and function in the world. Unfortunately, there are a lot of negative experiences that a child may have when going through school. Whatever those experiences may be, it would be a good idea to have a child participate in martial arts classes. Doing so will give them the tools they need to survive the school experience. The benefits associated with taking martial arts classes are essential for them to be able to have a positive experience in school.</p>\n<h5>Helps them earn better grades in school</h5>\n<p>Getting good grades is reflective of a child’s comprehension of the material. But, it is also indicative of their discipline and responsibility traits. Through martial arts, students are to learn the fundamentals of stretch and physical routines. They also learn to become disciplined with practice and keeping up with their cleanliness of uniforms. Children learn how to be punctual and can focus their daily thoughts on the tasks at hand. Thus, being able to exhibit these positive traits will translate to better grades as schooling requires the proficiency of these characteristics.</p>\n<h5>Gives them the confidence to stand up to bullies</h5>\n<p>Bullying is a very prominent and unfortunate experience that many children will either witness or become victims of in their lifetimes. Being a part of martial arts can give children the strength and confidence that they need to stand up to these negative individuals. Not only will they learn about self-defense strategies, they will be able to feel assertive and courageous. Possessing self-confidence is the number one way for a child to be able to stand up for him/herself in any threatening situation. Through martial arts, they will learn that not all conflicts have to be physical. They will possess the mature mindset to tackle any conflict with assurance and pride.</p>\n<h5>Gives them the ability to make friends</h5>\n<p>Having friends and keeping them can be the big difference between a positive and negative school experience for children. They will latch onto people who share common interests with them and feel devastated when those relationships disappear. However, for children who regularly practice martial arts, they have a different capacity to make and keep friends in their circle. Besides making friends in the martial arts classes themselves, children are able to easily socialize and collaborate with other students at school. They instill a lot of the same discipline and traits they learn from martial arts in their everyday lives. For instance, they may be first to initiate a conversation with quiet students because they feel confident in themselves to do so.</p>\n<p>Being a part of something special such as martial arts can be greatly impactful for children. Especially when it comes to school, children can gain invaluable skills and behaviors that will allow them to have more successful experiences in social settings. Although school is meant to teach them about a variety of things, having martial arts as a supplement can significantly affect the way they approach schooling and their overall experiences.</p>\n]]></content:encoded>\n\t\t\t\t\t\n\t\t\n\t\t\n\t\t\t</item>\n\t</channel>\n</rss>",
+    "headings": [],
+    "ctas": [],
+    "inferred_intent": {
+      "primary": "programs",
+      "secondary": [
+        "faq"
+      ]
+    },
+    "hierarchy_summary": "No headings found"
+  },
+  "images": [],
+  "third_party": {
+    "analytics": [],
+    "booking": [],
+    "payment": [],
+    "chat": [],
+    "social": [],
+    "other": []
+  }
+}
